@@ -28,3 +28,6 @@ Arastrar al añadir nodo para suavizarlo directamente.
 
 ![Captura desde 2023-10-02 10-14-53](https://github.com/Fasero11/Mecatronica-2023-2024/assets/86266311/b1e04e17-27a0-46e8-a2e8-4a650ad1909c)
 
+#### Diferencia
+
+![Captura desde 2023-10-02 10-18-27](https://github.com/Fasero11/Mecatronica-2023-2024/assets/86266311/e5b2801c-c7f3-4189-bad2-71a28a188e5d)
