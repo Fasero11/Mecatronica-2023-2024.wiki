@@ -14,3 +14,8 @@ Arastrar al añadir nodo para suavizarlo directamente.
 
 ![Captura desde 2023-10-02 09-56-01](https://github.com/Fasero11/Mecatronica-2023-2024/assets/86266311/76d49a8d-e0cf-4909-aeed-b951f968ae7b)
 
+Geometría Constructiva -> Unión
+
+![Captura desde 2023-10-02 10-10-47](https://github.com/Fasero11/Mecatronica-2023-2024/assets/86266311/d5114758-4160-4a58-9f72-6ea76deba124)
+
+
